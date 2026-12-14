@@ -6,34 +6,33 @@
 
 [![Rusty's Corner](https://img.shields.io/badge/Rusty's_Corner-neocities-ff6f91?style=flat-square)](https://rustyisacat.neocities.org)
 [![rusty.is-a.dev](https://img.shields.io/badge/rusty.is--a.dev-portfolio-7c5cff?style=flat-square)](https://rusty.is-a.dev)
-[![rusty-workshop](https://img.shields.io/badge/rusty--workshop-projects-2ea043?style=flat-square&logo=github)](https://github.com/rusty-workshop)
 
 </div>
 
-I like taking hardware nobody wanted anymore (an Echo Show, a smartwatch, a TV remote, an old Dell laptop) and turning it into something I actually use every day. Most of my stuff lives over at **[rusty-workshop](https://github.com/rusty-workshop)**.
+I like taking hardware nobody wanted anymore (an Echo Show, a smartwatch, a TV remote, an old Dell laptop) and turning it into something I actually use every day. Most of my stuff is in **[my repos](https://github.com/rustyisacat?tab=repositories)**.
 
 ### ⌚ gadgets & wearables
 
 | | |
 |---|---|
-| **[Gambit](https://github.com/rusty-workshop/gambit)** | Lichess correspondence chess on a Wear OS watch |
-| **[Flippod](https://github.com/rusty-workshop/flippod)** | an iPod-style music player and home screen for the TCL Flip 4 flip phone |
-| **[Flick](https://github.com/rusty-workshop/flick)** | turn your watch into a programmable NFC tag |
-| **[Muse Echo](https://github.com/rusty-workshop/muse-echo)** | an Echo Show 5 reborn as a Muse gadget, with Puff the blob |
-| **[Lookout](https://github.com/rusty-workshop/tv-lookout)** | clock, weather, homelab and chess wall display for the living room TV |
-| **[TV Button Remap](https://github.com/rusty-workshop/tv-button-remap)** | make a Sony BRAVIA remote's buttons do what you actually want |
-| **[flipper-spotify-remote](https://github.com/rusty-workshop/flipper-spotify-remote)** | Spotify now-playing and remote for the Flipper Zero |
+| **[Gambit](https://github.com/rustyisacat/gambit)** | Lichess correspondence chess on a Wear OS watch |
+| **[Flippod](https://github.com/rustyisacat/flippod)** | an iPod-style music player and home screen for the TCL Flip 4 flip phone |
+| **[Flick](https://github.com/rustyisacat/flick)** | turn your watch into a programmable NFC tag |
+| **[Muse Echo](https://github.com/rustyisacat/muse-echo)** | an Echo Show 5 reborn as a Muse gadget, with Puff the blob |
+| **[Lookout](https://github.com/rustyisacat/tv-lookout)** | clock, weather, homelab and chess wall display for the living room TV |
+| **[TV Button Remap](https://github.com/rustyisacat/tv-button-remap)** | make a Sony BRAVIA remote's buttons do what you actually want |
+| **[flipper-spotify-remote](https://github.com/rustyisacat/flipper-spotify-remote)** | Spotify now-playing and remote for the Flipper Zero |
 
 ### 🖥️ linux desktop
 
 | | |
 |---|---|
-| **[Hyprform](https://github.com/rusty-workshop/hyprform)** | a GUI for editing your Hyprland config |
-| **[LiveWall](https://github.com/rusty-workshop/livewall)** | wallpaper library manager with tags, search and a Hyprland picker |
-| **[FocusGuard](https://github.com/rusty-workshop/focusguard)** | app and website blocker for Arch + Hyprland, no root needed |
-| **[ii-snap](https://github.com/rusty-workshop/ii-snap)** | snapshot and restore for the illogical-impulse dots |
-| **[ii-update-check](https://github.com/rusty-workshop/ii-update-check)** | a heads-up when end-4/dots-hyprland gets new commits |
-| **[plymouth-ii-theme](https://github.com/rusty-workshop/plymouth-ii-theme)** | a Material You boot theme that follows your wallpaper colors |
+| **[Hyprform](https://github.com/rustyisacat/hyprform)** | a GUI for editing your Hyprland config |
+| **[LiveWall](https://github.com/rustyisacat/livewall)** | wallpaper library manager with tags, search and a Hyprland picker |
+| **[FocusGuard](https://github.com/rustyisacat/focusguard)** | app and website blocker for Arch + Hyprland, no root needed |
+| **[ii-snap](https://github.com/rustyisacat/ii-snap)** | snapshot and restore for the illogical-impulse dots |
+| **[ii-update-check](https://github.com/rustyisacat/ii-update-check)** | a heads-up when end-4/dots-hyprland gets new commits |
+| **[plymouth-ii-theme](https://github.com/rustyisacat/plymouth-ii-theme)** | a Material You boot theme that follows your wallpaper colors |
 
 ### 🧰 what i use
 
