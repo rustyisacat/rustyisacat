@@ -8,7 +8,9 @@
 
 </div>
 
-I like taking hardware nobody wanted anymore (an Echo Show, a smartwatch, a TV remote, an old Dell laptop) and turning it into something I actually use every day. Most of my stuff is in **[my repos](https://github.com/rustyisacat?tab=repositories)**.
+**🏆 Top 10% finisher, HackerRank Orchestrate '26**
+
+I'm a student, highly skilled with AI agents and coding. I like taking hardware nobody wanted anymore (an Echo Show, a smartwatch, a TV remote, an old Dell laptop) and turning it into something I actually use every day. Most of my stuff is in **[my repos](https://github.com/rustyisacat?tab=repositories)**.
 
 ### ⌚ gadgets & wearables
 
@@ -44,14 +46,6 @@ I like taking hardware nobody wanted anymore (an Echo Show, a smartwatch, a TV r
 ![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?style=flat-square&logo=hyprland&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Wear OS](https://img.shields.io/badge/Wear_OS-4285F4?style=flat-square&logo=wearos&logoColor=white)
-
-### 🐍 my year, eaten
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rustyisacat/rustyisacat/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rustyisacat/rustyisacat/output/github-snake.svg" />
-  <img alt="a snake eating my contribution graph" src="https://raw.githubusercontent.com/rustyisacat/rustyisacat/output/github-snake.svg" />
-</picture>
 
 <div align="center">
 <sub>everything's AGPL unless it says otherwise · thanks for stopping by ✨</sub>
