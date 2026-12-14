@@ -16,23 +16,23 @@ I like taking hardware nobody wanted anymore (an Echo Show, a smartwatch, a TV r
 
 | | |
 |---|---|
-| **[Gambit](https://gambit.rusty.is-a.dev)** | Lichess correspondence chess on a Wear OS watch |
-| **[Flippod](https://rusty-workshop.github.io/flippod/)** | an iPod-style music player and home screen for the TCL Flip 4 flip phone |
-| **[Flick](https://flick.rusty.is-a.dev)** | turn your watch into a programmable NFC tag |
-| **[Muse Echo](https://muse-echo.rusty.is-a.dev)** | an Echo Show 5 reborn as a Muse gadget, with Puff the blob |
-| **[Lookout](https://lookout.rusty.is-a.dev)** | clock, weather, homelab and chess wall display for the living room TV |
-| **[TV Button Remap](https://tv-button-remap.rusty.is-a.dev)** | make a Sony BRAVIA remote's buttons do what you actually want |
+| **[Gambit](https://github.com/rusty-workshop/gambit)** | Lichess correspondence chess on a Wear OS watch |
+| **[Flippod](https://github.com/rusty-workshop/flippod)** | an iPod-style music player and home screen for the TCL Flip 4 flip phone |
+| **[Flick](https://github.com/rusty-workshop/flick)** | turn your watch into a programmable NFC tag |
+| **[Muse Echo](https://github.com/rusty-workshop/muse-echo)** | an Echo Show 5 reborn as a Muse gadget, with Puff the blob |
+| **[Lookout](https://github.com/rusty-workshop/tv-lookout)** | clock, weather, homelab and chess wall display for the living room TV |
+| **[TV Button Remap](https://github.com/rusty-workshop/tv-button-remap)** | make a Sony BRAVIA remote's buttons do what you actually want |
 | **[flipper-spotify-remote](https://github.com/rusty-workshop/flipper-spotify-remote)** | Spotify now-playing and remote for the Flipper Zero |
 
 ### 🖥️ linux desktop
 
 | | |
 |---|---|
-| **[Hyprform](https://hyprform.rusty.is-a.dev)** | a GUI for editing your Hyprland config |
-| **[LiveWall](https://livewall.rusty.is-a.dev)** | wallpaper library manager with tags, search and a Hyprland picker |
-| **[FocusGuard](https://focusguard.rusty.is-a.dev)** | app and website blocker for Arch + Hyprland, no root needed |
-| **[ii-snap](https://ii-snap.rusty.is-a.dev)** | snapshot and restore for the illogical-impulse dots |
-| **[ii-update-check](https://ii-update-check.rusty.is-a.dev)** | a heads-up when end-4/dots-hyprland gets new commits |
+| **[Hyprform](https://github.com/rusty-workshop/hyprform)** | a GUI for editing your Hyprland config |
+| **[LiveWall](https://github.com/rusty-workshop/livewall)** | wallpaper library manager with tags, search and a Hyprland picker |
+| **[FocusGuard](https://github.com/rusty-workshop/focusguard)** | app and website blocker for Arch + Hyprland, no root needed |
+| **[ii-snap](https://github.com/rusty-workshop/ii-snap)** | snapshot and restore for the illogical-impulse dots |
+| **[ii-update-check](https://github.com/rusty-workshop/ii-update-check)** | a heads-up when end-4/dots-hyprland gets new commits |
 | **[plymouth-ii-theme](https://github.com/rusty-workshop/plymouth-ii-theme)** | a Material You boot theme that follows your wallpaper colors |
 
 ### 🧰 what i use
